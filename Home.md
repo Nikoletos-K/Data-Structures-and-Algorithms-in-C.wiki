@@ -1,8 +1,3 @@
-<center><img src="./img/logo.png" align="center"></center>
-
-
----
-
 
 [![run-tests](https://github.com/Nikoletos-K/Data-Stuctures-and-Algorithms-in-C/actions/workflows/run-tests.yml/badge.svg)](https://github.com/Nikoletos-K/Data-Stuctures-and-Algorithms-in-C/actions/workflows/run-tests.yml)
 
